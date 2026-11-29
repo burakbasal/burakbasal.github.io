@@ -101,19 +101,17 @@ export const projects: Project[] = [
   },
   {
     index: '06',
-    title: 'Global Bilgi · CallSim',
-    kind: { en: 'Voice simulation · Live demo', tr: 'Ses simülasyonu · Canlı demo' },
+    title: 'void',
+    kind: { en: 'Messaging · Live demo', tr: 'Mesajlaşma · Canlı demo' },
     description: {
-      en: 'A Turkish call-centre simulation and candidate assessment platform with live voice interviews and explainable scoring. Live at gbsim.pages.dev.',
-      tr: 'Canlı sesli görüşme ve açıklanabilir değerlendirme sunan Türkçe çağrı merkezi simülasyonu ve aday değerlendirme platformu. Yayında: gbsim.pages.dev.',
+      en: 'A keyboard-first, real-time terminal messaging platform with rooms, direct messages and Supabase Realtime. Live at void-deh.pages.dev.',
+      tr: 'Klavyeye odaklı, gerçek zamanlı terminal mesajlaşma platformu; odalar, özel mesajlar ve Supabase Realtime. Yayında: void-deh.pages.dev.',
     },
-    tags: ['Python', 'TypeScript', 'PostgreSQL'],
-    image: '/images/callsim.webp',
-    links: [{ label: 'live', href: 'https://gbsim.pages.dev/' }],
-    note: {
-      en: 'The demo runs against a local origin, so it can be offline.',
-      tr: 'Demo yerel origin üzerinden çalışır; kapalıyken erişilemeyebilir.',
-    },
-    privateRepo: true,
+    tags: ['Next.js', 'TypeScript', 'Supabase'],
+    image: '/images/void.webp',
+    links: [
+      { label: 'live', href: 'https://void-deh.pages.dev/' },
+      { label: 'source', href: 'https://github.com/burakbasal/void' },
+    ],
   },
 ]

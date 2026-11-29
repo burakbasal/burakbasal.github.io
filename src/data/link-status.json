@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-23T22:20:31.670Z",
+  "checkedAt": "2026-11-29T14:24:31.914Z",
   "total": 6,
-  "online": 5,
+  "online": 6,
   "results": [
     {
       "url": "https://roamcroft.com/",
@@ -34,10 +34,10 @@
       "final": "https://burakbasal.github.io/rezonans/"
     },
     {
-      "url": "https://gbsim.pages.dev/",
-      "status": 503,
-      "ok": false,
-      "final": "https://gbsim.pages.dev/"
+      "url": "https://void-deh.pages.dev/",
+      "status": 200,
+      "ok": true,
+      "final": "https://void-deh.pages.dev/"
     }
   ]
 }

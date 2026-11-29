@@ -41,7 +41,7 @@ the remaining items need an account or genuine third-party links.
 ## Genuine authority signals (do not fake)
 
 - Publish a short launch or update post on dev.to, Hashnode or Medium that links to the site.
-- Share a real project write-up (Roamcroft or CallSim) where the demo itself is relevant.
+- Share a real project write-up (Roamcroft or void) where the demo itself is relevant.
 - Add the site to an existing personal README or portfolio directory you already control.
 - Keep the six demo links healthy; the weekly monitor and the live badge expose dead links.
 - Add new work only when it is real: every card must have a live URL, a real screenshot and
