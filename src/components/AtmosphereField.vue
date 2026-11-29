@@ -30,7 +30,7 @@ function readTheme() {
 
 function resize() {
   if (!canvas.value) return
-  const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
+  const dpr = Math.min(window.devicePixelRatio || 1, 1.25)
   width = window.innerWidth
   height = window.innerHeight
   canvas.value.width = Math.round(width * dpr)
@@ -39,7 +39,7 @@ function resize() {
   canvas.value.style.height = `${height}px`
   ctx?.setTransform(dpr, 0, 0, dpr, 0, 0)
 
-  const count = Math.min(28, Math.max(12, Math.round(width / 44)))
+  const count = Math.min(18, Math.max(10, Math.round(width / 64)))
   nodes = Array.from({ length: count }, () => ({
     x: Math.random() * width,
     y: Math.random() * height,
@@ -140,7 +140,7 @@ function draw() {
 
 function loop(time: number) {
   frame = requestAnimationFrame(loop)
-  if (time - last < 50) return
+  if (time - last < 100) return
   last = time
   for (const node of nodes) stepNode(node)
   scrollImpulse *= 0.86
