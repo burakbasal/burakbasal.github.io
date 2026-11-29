@@ -3,9 +3,6 @@ import fs from 'node:fs'
 const urls = [
   'https://roamcroft.com/',
   'https://satkolay.com/',
-  'https://burakbasal.github.io/endless-wordle/',
-  'https://burakbasal.github.io/wall-race/',
-  'https://burakbasal.github.io/rezonans/',
   'https://void-deh.pages.dev/',
 ]
 

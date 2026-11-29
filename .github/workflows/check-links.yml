@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Check the six public demo URLs
+      - name: Check the three public project URLs
         run: node scripts/check-links.mjs
 
       - name: Commit refreshed status

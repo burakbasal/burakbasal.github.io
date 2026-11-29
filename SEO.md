@@ -11,7 +11,7 @@ the remaining items need an account or genuine third-party links.
 - Turkish title and description, switched with the language control, plus `og:locale:alternate`.
 - Open Graph and Twitter cards with a 1200x630 `og-image.png` and image alt text.
 - JSON-LD `@graph`: `Person` (both names, title, verified profiles, `knowsAbout`), `WebSite` and
-  `ItemList` with all six real project URLs and screenshots.
+  `ItemList` with the three real project URLs and screenshots.
 - `robots.txt` is default-deny: only named search engines and link-preview bots may crawl; GPTBot,
   CCBot, ClaudeBot, Google-Extended and other AI crawlers are refused. `noai`/`noimageai` are declared
   in meta and in the Worker's `X-Robots-Tag`. `llms.txt` now contains an explicit refusal instead of
@@ -43,7 +43,7 @@ the remaining items need an account or genuine third-party links.
 - Publish a short launch or update post on dev.to, Hashnode or Medium that links to the site.
 - Share a real project write-up (Roamcroft or void) where the demo itself is relevant.
 - Add the site to an existing personal README or portfolio directory you already control.
-- Keep the six demo links healthy; the weekly monitor and the live badge expose dead links.
+- Keep the three project links healthy; the weekly monitor and the live badge expose dead links.
 - Add new work only when it is real: every card must have a live URL, a real screenshot and
   no invented metric.
 

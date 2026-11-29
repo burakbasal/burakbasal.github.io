@@ -33,7 +33,7 @@ jobs:
             if (!match) throw new Error("JSON-LD missing");
             const data = JSON.parse(match[1]);
             const list = data["@graph"]?.find((node) => node["@type"] === "ItemList");
-            if (list?.itemListElement?.length !== 6) throw new Error("Project ItemList incomplete");
+            if (list?.itemListElement?.length !== 3) throw new Error("Project ItemList incomplete");
             console.log(`JSON-LD projects: ${list.itemListElement.length}`);
           '
 
