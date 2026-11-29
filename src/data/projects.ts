@@ -21,18 +21,17 @@ export interface Project {
 }
 
 /**
- * The portfolio shows three projects only. Every entry links to a verified
- * public URL and uses a screenshot captured from the live page or supplied by
- * the owner. No private or internal links are published.
+ * Three projects. Every entry links to a verified public URL and uses a real
+ * screenshot. No private or internal links are published.
  */
 export const projects: Project[] = [
   {
     index: '01',
     title: 'Roamcroft',
-    kind: { en: 'Browser game · Public', tr: 'Tarayıcı oyunu · Açık kaynak' },
+    kind: { en: 'Browser game', tr: 'Tarayıcı oyunu' },
     description: {
-      en: 'An isometric, real-time 3D farming and exploration world with cooperative village building. Live at roamcroft.com.',
-      tr: 'İzometrik, gerçek zamanlı 3D çiftlik ve keşif dünyası; co-op köy kurma. Yayında: roamcroft.com.',
+      en: 'A browser game about farming and exploration. Live at roamcroft.com.',
+      tr: 'Çiftlik ve keşif temalı bir tarayıcı oyunu. Yayında: roamcroft.com.',
     },
     tags: ['TypeScript', 'React', 'Three.js', 'Cloudflare'],
     image: '/images/roamcroft.webp',
@@ -43,11 +42,11 @@ export const projects: Project[] = [
   },
   {
     index: '02',
-    title: 'satkolay',
-    kind: { en: 'Marketplace · Public', tr: 'Pazar yeri · Açık kaynak' },
+    title: 'SatKolay',
+    kind: { en: 'Marketplace', tr: 'Pazar yeri' },
     description: {
-      en: 'A second-hand marketplace built with Next.js and a PostgreSQL data layer. Live at satkolay.com.',
-      tr: 'Next.js ve PostgreSQL veri katmanıyla geliştirilmiş ikinci el pazar yeri. Yayında: satkolay.com.',
+      en: 'A second-hand marketplace. Live at satkolay.com.',
+      tr: 'İkinci el pazar yeri. Yayında: satkolay.com.',
     },
     tags: ['Next.js', 'TypeScript', 'PostgreSQL'],
     image: '/images/satkolay.webp',
@@ -62,13 +61,13 @@ export const projects: Project[] = [
   },
   {
     index: '03',
-    title: 'void',
-    kind: { en: 'Messaging · Live demo', tr: 'Mesajlaşma · Canlı demo' },
+    title: 'VOID',
+    kind: { en: 'Messaging', tr: 'Mesajlaşma' },
     description: {
-      en: 'A keyboard-first, real-time terminal messaging platform with rooms, direct messages and Supabase Realtime. Live at void-deh.pages.dev.',
-      tr: 'Klavyeye odaklı, gerçek zamanlı terminal mesajlaşma platformu; odalar, özel mesajlar ve Supabase Realtime. Yayında: void-deh.pages.dev.',
+      en: 'A terminal messaging app. Live at void-deh.pages.dev.',
+      tr: 'Terminal tabanlı bir mesajlaşma uygulaması. Yayında: void-deh.pages.dev.',
     },
-    tags: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL'],
+    tags: ['Next.js', 'TypeScript', 'PostgreSQL'],
     image: '/images/void.webp',
     links: [
       { label: 'live', href: 'https://void-deh.pages.dev/' },

@@ -7,8 +7,8 @@ const areas = [
     n: '01',
     name: { en: 'Software engineering', tr: 'Yazılım mühendisliği' },
     detail: {
-      en: 'Component systems, typed data flows and interfaces that stay fast as they grow.',
-      tr: 'Bileşen sistemleri, tipli veri akışları ve büyüdükçe hızlı kalan arayüzler.',
+      en: 'Components, typed data and fast interfaces.',
+      tr: 'Bileşenler, tipli veri ve hızlı arayüzler.',
     },
     tags: ['Vue 3', 'React', 'TypeScript', 'Vite'],
   },
@@ -16,8 +16,8 @@ const areas = [
     n: '02',
     name: { en: 'Interface & motion', tr: 'Arayüz & hareket' },
     detail: {
-      en: 'CSS architecture, considered transitions and micro-interactions that guide without distracting.',
-      tr: 'CSS mimarisi, özenli geçişler ve dikkat dağıtmadan yönlendiren mikro etkileşimler.',
+      en: 'CSS, simple transitions and accessible interactions.',
+      tr: 'CSS, sade geçişler ve erişilebilir etkileşimler.',
     },
     tags: ['CSS', 'Motion', 'Accessibility'],
   },
@@ -25,8 +25,8 @@ const areas = [
     n: '03',
     name: { en: 'Game development', tr: 'Oyun geliştirme' },
     detail: {
-      en: 'Browser worlds, input handling, rendering budgets and the performance work behind them.',
-      tr: 'Tarayıcı dünyaları, girdi yönetimi, render bütçeleri ve arkasındaki performans çalışması.',
+      en: 'Browser games, input and rendering.',
+      tr: 'Tarayıcı oyunları, girdi ve render.',
     },
     tags: ['Three.js', 'Game logic', 'Mobile input'],
   },
@@ -34,10 +34,10 @@ const areas = [
     n: '04',
     name: { en: 'Backend foundations', tr: 'Backend temelleri' },
     detail: {
-      en: 'Enough systems work to ship the whole thing: data layers, APIs and real-time infrastructure.',
-      tr: 'Ürünü baştan sona yayınlamak için gereken sistem çalışması: veri katmanları, API’ler ve gerçek zamanlı altyapı.',
+      en: 'Databases, APIs and hosting.',
+      tr: 'Veritabanları, API’ler ve barındırma.',
     },
-    tags: ['Node.js', 'PostgreSQL', 'Supabase', 'Cloudflare'],
+    tags: ['Node.js', 'PostgreSQL', 'Cloudflare'],
   },
 ]
 
